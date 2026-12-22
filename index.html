@@ -1,63 +1,14 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>G.P Mobil Tech</title>
-<style>
-*{box-sizing:border-box}
-html,body{margin:0;padding:0;background:#0a0a0a;color:#fff;font-family:Arial,sans-serif;text-align:center;overflow-x:hidden}
-header{padding:50px 20px;background:linear-gradient(180deg,#0a0a0a,#062b16)}
-h1{font-size:42px;margin:0}h1 span{color:#00ff66}
-p{color:#ccc;font-size:18px;line-height:1.5}
-.btn{display:inline-block;background:#00ff66;color:#000;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px;margin:15px 0}
-section{padding:30px 20px}
-.card{background:#151515;border:1px solid #00ff66;border-radius:15px;padding:20px;margin:15px auto;max-width:400px}
-.card h3{color:#00ff66}
-footer{padding:25px;color:#888}
-#botBtn{position:fixed;right:18px;bottom:18px;background:#00ff66;color:#000;border:none;border-radius:50px;padding:15px 20px;font-weight:bold;font-size:16px;z-index:99;box-shadow:0 0 15px #00ff66}
-#bot{display:none;position:fixed;right:15px;bottom:80px;width:300px;max-width:90vw;background:#111;border:2px solid #00ff66;border-radius:18px;padding:18px;z-index:99;text-align:left}
-#bot h3{color:#00ff66;margin-top:0}
-#bot a{display:block;background:#1d1d1d;color:#fff;text-decoration:none;padding:12px;border-radius:10px;margin:8px 0;border:1px solid #333}
-</style>
-</head>
-<body>
-<header>
-<h1>G.P <span>Mobil Tech</span></h1>
-<p>Reparación de celulares rápida y confiable 🔧📱</p>
-<a class="btn" href="https://wa.me/18297596943?text=Hola%20G.P%20Mobil%20Tech,%20necesito%20reparar%20mi%20celular">Escríbeme por WhatsApp</a>
-<p>Lunes a Sábado<br>10:00 AM - 7:00 PM</p>
-</header>
-<section>
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>G.P Mobil Tech</title><style>body{margin:0;background:#0a0a0a;color:#fff;font-family:Arial;text-align:center}header{padding:40px 15px;background:#062b16}h1 span{color:#00ff66}.btn{display:inline-block;background:#00ff66;color:#000;padding:14px 25px;border-radius:30px;text-decoration:none;font-weight:bold}.card{background:#151515;border:1px solid #00ff66;border-radius:15px;padding:18px;margin:12px}.card h3{color:#00ff66}#botBtn{position:fixed;right:15px;bottom:15px;background:#00ff66;border:0;border-radius:50px;padding:14px 18px;font-weight:bold}#bot{display:none;position:fixed;right:15px;bottom:75px;width:280px;background:#111;border:2px solid #00ff66;border-radius:15px;padding:15px;text-align:left}#bot a{display:block;color:#fff;background:#222;padding:11px;margin:7px 0;border-radius:10px;text-decoration:none}</style></head><body>
+<header><h1>G.P <span>Mobil Tech</span></h1><p>Reparación de celulares 🔧📱</p><a class="btn" href="https://wa.me/18297596943">Escríbeme por WhatsApp</a><p>Lunes a Sábado 10AM - 7PM</p></header>
 <h2>Mis Servicios</h2>
-<div class="card"><h3>🔓 Desbloqueo</h3><p>Desbloqueo de celulares</p></div>
-<div class="card"><h3>🔋 Batería</h3><p>Cambio de batería</p></div>
-<div class="card"><h3>🔌 Pin de Carga</h3><p>Reparación y cambio de pin de carga</p></div>
-<div class="card"><h3>📱 Pantalla</h3><p>Cambio de pantalla</p></div>
-<div class="card"><h3>✨ Tapa Trasera</h3><p>Cambio de tapa trasera</p></div>
-</section>
-<section>
-<h2>¿Cómo trabajo?</h2>
-<p>Trabajo desde mi casa.<br>Escríbeme por WhatsApp para coordinar tu reparación.</p>
+<div class="card"><h3>🔓 Desbloqueo</h3></div>
+<div class="card"><h3>🔋 Batería</h3></div>
+<div class="card"><h3>🔌 Pin de Carga</h3></div>
+<div class="card"><h3>📱 Pantalla</h3></div>
+<div class="card"><h3>✨ Tapa Trasera</h3></div>
+<p>Trabajo desde mi casa.<br>Escríbeme para coordinar.</p>
 <a class="btn" href="https://wa.me/18297596943">829-759-6943</a>
-</section>
-<footer>G.P Mobil Tech © 2026</footer>
-
-<button id="botBtn" onclick="abrirBot()">💬 Chat</button>
-<div id="bot">
-<h3>🤖 G.P Bot</h3>
-<p>Hola 👋 ¿Qué necesitas reparar?</p>
-<a href="https://wa.me/18297596943?text=Hola,%20quiero%20cambiar%20la%20pantalla%20de%20mi%20celular">📱 Cambiar pantalla</a>
-<a href="https://wa.me/18297596943?text=Hola,%20quiero%20cambiar%20la%20batería%20de%20mi%20celular">🔋 Cambiar batería</a>
-<a href="https://wa.me/18297596943?text=Hola,%20tengo%20problema%20con%20el%20pin%20de%20carga">🔌 Pin de carga</a>
-<a href="https://wa.me/18297596943?text=Hola,%20quiero%20desbloquear%20mi%20celular">🔓 Desbloqueo</a>
-<a href="https://wa.me/18297596943?text=Hola,%20quiero%20cambiar%20la%20tapa%20trasera">✨ Tapa trasera</a>
-</div>
-<script>
-function abrirBot(){
-let b=document.getElementById('bot');
-b.style.display=b.style.display=='block'?'none':'block';
-}
-</script>
-</body>
-</html>
+<p>G.P Mobil Tech © 2026</p>
+<button id="botBtn" onclick="let b=document.getElementById('bot');b.style.display=b.style.display=='block'?'none':'block'">💬 Chat</button>
+<div id="bot"><h3 style="color:#00ff66">🤖 G.P Bot</h3><p>Hola 👋 ¿Qué necesitas?</p><a href="https://wa.me/18297596943?text=Hola,%20quiero%20cambiar%20mi%20pantalla">📱 Pantalla</a><a href="https://wa.me/18297596943?text=Hola,%20quiero%20cambiar%20mi%20batería">🔋 Batería</a><a href="https://wa.me/18297596943?text=Hola,%20pin%20de%20carga">🔌 Pin de carga</a><a href="https://wa.me/18297596943?text=Hola,%20quiero%20desbloqueo">🔓 Desbloqueo</a></div>
+</body></html>
